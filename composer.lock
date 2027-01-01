@@ -4,8 +4,88 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2ae5b951e6d3206cbe2de4f550204a28",
+    "content-hash": "f22509a3e45fefcf3843b2596d108461",
     "packages": [
+        {
+            "name": "contributte/vite",
+            "version": "v0.3.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/contributte/vite.git",
+                "reference": "790783f54ec3dadc7cbcd051674fff4155b4889d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/contributte/vite/zipball/790783f54ec3dadc7cbcd051674fff4155b4889d",
+                "reference": "790783f54ec3dadc7cbcd051674fff4155b4889d",
+                "shasum": ""
+            },
+            "require": {
+                "nette/application": "^3.0.8",
+                "nette/di": "^3.1.8",
+                "php": ">=8.2",
+                "tracy/tracy": "^2.10.5"
+            },
+            "require-dev": {
+                "contributte/phpstan": "^0.2.0",
+                "contributte/qa": "^0.4.0",
+                "contributte/tester": "^0.3.0",
+                "latte/latte": "^3.0.12"
+            },
+            "suggest": {
+                "latte/latte": "to enable Latte integration via {vite} macro",
+                "tracy/tracy": "to enable asset debugging in the debug bar panel"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "0.3.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Contributte\\Vite\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Lubomír Blažek",
+                    "email": "email@lubomirblazek.cz",
+                    "homepage": "https://lubomirblazek.cz"
+                },
+                {
+                    "name": "Milan Matějček",
+                    "email": "milan.matejcek@gmail.com"
+                }
+            ],
+            "description": "Vite integration for Nette Framework.",
+            "homepage": "https://github.com/contributte/vite",
+            "keywords": [
+                "nette",
+                "vite"
+            ],
+            "support": {
+                "email": "email@lubomirblazek.cz",
+                "issues": "https://github.com/contributte/vite/issues",
+                "source": "https://github.com/contributte/vite/tree/v0.3.0"
+            },
+            "funding": [
+                {
+                    "url": "https://contributte.org/partners.html",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/f3l1x",
+                    "type": "github"
+                }
+            ],
+            "time": "2025-12-28T15:00:31+00:00",
+            "published-time": "2025-12-28T15:02:03+00:00"
+        },
         {
             "name": "latte/latte",
             "version": "v3.1.2",
@@ -1674,5 +1754,5 @@
         "php": "^8.4"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.11.0"
 }
