@@ -6,4 +6,5 @@ extensions:
 
 vite:
     manifestFile: %wwwDir%/manifest.json
+    filterName: asset
     templateProperty: vite
